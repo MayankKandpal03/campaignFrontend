@@ -19,7 +19,7 @@ const api = axios.create({
 });
 
 // FIX: Added "/login" so the server's Set-Cookie headers are processed on mobile
-const COOKIE_ROUTES = ['/login', '/logout', '/refresh-token'];
+const COOKIE_ROUTES = ['/logout', '/refresh-token'];
 
 api.interceptors.request.use(
   (config) => {
